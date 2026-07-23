@@ -1,0 +1,14 @@
+author = 'Oxalin'
+country_code = 'GB'
+description = "Weymouth to Dorchester"
+display_name = 'Weymouth'
+doc_files = [ 'Weymouth.md' ]
+factual = true
+img_files = [ 'Weymouth.bmp' ]
+name = 'Weymouth'
+release_date = '2022-06-08'
+rly_file = 'Weymouth.rly'
+ttb_files = [ 'Weymouth 29-06-22.ttb' ]
+year = 2022
+signal_position - "left"
+version = '1.0.0'
